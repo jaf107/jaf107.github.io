@@ -271,40 +271,39 @@
     ]
   },
   {
-    "id": "opal-ai",
-    "title": "AI Platform Integration",
-    "subtitle": "AI SDK Integration + Block-based Document UI",
+    "id": "ai-assistant",
+    "title": "AI Assistant Work",
+    "subtitle": "UI resource and in-app assistant SDK",
     "tech": [
+      "TypeScript",
+      "React",
       "Node.js",
-      "MCP",
-      "LLMs",
-      "React"
+      "LLMs"
     ],
     "category": "AI",
-    "year": "2025",
+    "year": "2025–2026",
     "badge": "Shipped at Optimizely",
-    "summary": "End-to-end integration of an AI SDK across the platform: service migration, internal publishing pipeline, instrumentation, and a block-based AI document UI.",
-    "headline": "AI-context events across multiple product surfaces · graduated feature from beta to GA.",
-    "description": "I worked on the end-to-end AI integration into the platform, including infrastructure migration, the AI event-tracking layer, and a block-based AI document interface.",
+    "summary": "Work on Optimizely's AI assistant for marketing: the UI resource it uses to generate its UIs, and the first version of an in-app AI assistant service and SDK.",
+    "headline": "Generated UIs for Optimizely's AI assistant for marketing · in-app assistant SDK · product analytics events.",
+    "description": "I worked on the UI resource that Optimizely's AI assistant for marketing uses to generate its UIs. Before that, I co-authored the spec for an in-app AI assistant service and SDK and built its first version.",
     "sections": [
       {
-        "h": "SDK Integration & Infrastructure",
-        "body": "Migrated the AI service to a modern framework. Designed the internal package publishing pipeline. Built the permissions layer and test suite. Authored internal documentation that helped graduate the feature from beta to GA."
+        "h": "UI resource",
+        "body": "Worked on the UI resource that Optimizely's AI assistant for marketing uses to generate its UIs."
       },
       {
-        "h": "AI Event Instrumentation",
-        "body": "Built a reusable event-tracking hook and instrumented structured AI-context events across multiple product surfaces."
+        "h": "In-app assistant SDK",
+        "body": "Co-authored the tech spec. Built the first version of the backend service and the SDK. The team still develops it."
       },
       {
-        "h": "Block-based AI Document UI",
-        "body": "Implemented backend context extraction for LLM prompts, frontend block form interaction, and AI resource rendering for the platform's AI document interface."
+        "h": "Analytics events",
+        "body": "Built a reusable event-tracking React hook and added analytics events across the product."
       }
     ],
     "stack": {
-      "Backend": "Node.js (migrated to modern framework)",
-      "Publishing": "Internal package registry",
-      "Protocol": "MCP (Model Context Protocol)",
-      "Frontend": "React"
+      "Frontend": "React",
+      "Backend": "Node.js",
+      "Language": "TypeScript"
     },
     "links": []
   },
@@ -373,8 +372,8 @@
   },
   {
     "id": "optiaxiom",
-    "title": "Axiom Migration",
-    "subtitle": "Platform Migration to @optiaxiom/react",
+    "title": "Optiaxiom and the CMP Migration",
+    "subtitle": "Open-source design system and product migration",
     "tech": [
       "React",
       "TypeScript",
@@ -384,21 +383,21 @@
     "category": "Open Source",
     "year": "2024–2026",
     "badge": "Production at Optimizely",
-    "summary": "Multi-year migration from a legacy design library to Axiom: adapter components, component migrations, and dark-mode theming.",
-    "headline": "26 merged PRs in the open-source repo · adapter components · internal guides adopted across product teams.",
-    "description": "Axiom is Optimizely's open-source design system (`@optiaxiom/react`). My contributions span the full migration lifecycle of the platform, with 26 merged PRs in the public design-system repo (Oct 2024 – Jun 2026).",
+    "summary": "Core member of the team that built Optiaxiom, Optimizely's open-source design system. Built 14 accessible React components, then migrated the component library of Optimizely's Content Marketing Platform onto it.",
+    "headline": "14 accessible React components · migration behind feature flags · released to all customers in September 2025.",
+    "description": "Optiaxiom (`@optiaxiom/react`) is Optimizely's open-source design system. I was a core member of the team that built it, and I then migrated the component library of Optimizely's Content Marketing Platform (CMP) onto it.",
     "sections": [
       {
-        "h": "Adapter Components & Component Migrations",
-        "body": "Authored React/TypeScript adapter components that allowed the platform to incrementally migrate from the legacy library while preserving existing call-sites. Landed 26 merged PRs in the design-system repo, covering V1→V2 component conversions and net-new components (Aside with resize, SubNav, Range, and FileUpload file preview)."
+        "h": "Accessible components",
+        "body": "Built 14 React components on Radix primitives: Menu, Checkbox, Accordion, Pagination, Breadcrumb, Global navigation, Segmented control, Textarea, Chip, Link, Pill, Banner, Layout and Button group. Each has keyboard support, ARIA states and focus handling. In code review, we settled details such as whether a disabled button should stay reachable by keyboard."
       },
       {
-        "h": "Documentation",
-        "body": "Authored internal migration guides used across product teams."
+        "h": "Product migration",
+        "body": "Migrated CMP's component library onto Optiaxiom. Each component moved behind a feature flag with the old version as a fallback. The result went first to early-access customers and then, in September 2025, to all customers. Wrote the migration guide."
       },
       {
-        "h": "Other System Work",
-        "body": "Refactored Dark Mode to CSS variables; centralized fragmented status indicators into a unified status schema; added missing i18n locale variants."
+        "h": "Other system work",
+        "body": "Moved dark mode to CSS variables; centralized fragmented status indicators into one status schema; added missing i18n locale variants; added missing accessibility labels to icon-only buttons."
       }
     ],
     "stack": {
@@ -413,6 +412,78 @@
         "href": "https://github.com/optimizely-axiom/optiaxiom/pulls?q=is%3Apr+author%3Ajaf107+is%3Amerged"
       }
     ]
+  },
+  {
+    "id": "cmp-rebrand",
+    "title": "CMP Rebrand",
+    "subtitle": "Product rebrand, led end to end",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Feature flags"
+    ],
+    "category": "Full Stack",
+    "year": "2026",
+    "badge": "Led · released June 2026",
+    "summary": "Led the rebrand of Optimizely's Content Marketing Platform from planning to release. It reached all customers in June 2026.",
+    "headline": "Four-phase plan · runtime design-system switch · no change for customers until launch.",
+    "description": "I led the rebrand of Optimizely's Content Marketing Platform (CMP) from planning to release.",
+    "sections": [
+      {
+        "h": "Plan",
+        "body": [
+          "Phase 1: typography preparation.",
+          "Phase 2: the toggle infrastructure.",
+          "Phase 3: the design-system library upgrade in one change, with the flag off.",
+          "Phase 4: cleanup after launch.",
+          "Customers saw no change until launch."
+        ]
+      },
+      {
+        "h": "Runtime switch",
+        "body": "After a first approach proved unreliable, I implemented a runtime switch that loads one design-system version per session."
+      },
+      {
+        "h": "Other work",
+        "body": "Login page, icon set, settings page redesign and package deduplication."
+      },
+      {
+        "h": "Release",
+        "body": "Released to all customers in June 2026."
+      }
+    ],
+    "stack": {
+      "Framework": "React",
+      "Language": "TypeScript",
+      "Rollout": "Feature flag"
+    },
+    "links": []
+  },
+  {
+    "id": "cmp-comments",
+    "title": "Comments and Attachments Redesign",
+    "subtitle": "Technical lead",
+    "tech": [
+      "React",
+      "TypeScript"
+    ],
+    "category": "Full Stack",
+    "year": "2026",
+    "badge": "Tech lead · staged rollout",
+    "summary": "Technical lead of a redesign of commenting and attachments across the product, now in staged rollout to customers.",
+    "headline": "Split, assigned and reviewed the team's work.",
+    "description": "I am the technical lead of a redesign of commenting and attachments across Optimizely's Content Marketing Platform, now in staged rollout to customers.",
+    "sections": [
+      {
+        "h": "Role",
+        "body": "I split the work into tickets, assign it, review my teammates' changes, and build parts of it."
+      }
+    ],
+    "stack": {
+      "Framework": "React",
+      "Language": "TypeScript"
+    },
+    "links": []
   },
   {
     "id": "blueberry-auto",

@@ -6,20 +6,19 @@
     "location": "Dhaka, Bangladesh",
     "role": "Software Engineer II",
     "roleNote": "promoted from SE I, Apr 2026",
-    "period": "Apr 2024 – Present",
+    "period": "Mar 2024 – Present",
     "current": true,
-    "summary": "Part of CMP's platform team, contributing to AI feature development, design-system migrations, client bug triage, and feature requests alongside the broader platform.",
-    "themes": ["Design Systems", "AI Integration", "Platform Quality"],
+    "summary": "Works on Optimizely's Content Marketing Platform (CMP). Joined the open-source design-system team in 2024, moved to CMP's platform team in 2026, and is now technical lead of a redesign of commenting and attachments.",
+    "themes": ["Design Systems", "Technical Leadership", "AI Integration"],
     "bullets": [
-      { "t": "Design System Migration", "d": "Accelerated the platform's multi-year migration from a legacy design library to [Axiom](https://github.com/optimizely-axiom/optiaxiom) (`@optiaxiom/react`, Optimizely's open-source design system) by landing **26 merged PRs** upstream (V1→V2 component conversions plus net-new Aside, SubNav, Range, and FileUpload-preview components) and **10+ adapter components** in the product, and by writing the Migration Guide and Icon Contribution Guide that other product teams adopted." },
-      { "t": "Axiom V3 Brand Refresh", "d": "Rolled out the Axiom V3 token/color refresh across the product and eliminated duplicate React-context errors across micro-frontends by fixing the module-federation singleton configuration." },
-      { "t": "AI SDK Integration", "d": "Delivered end-to-end integration of an internal AI SDK by migrating its backing service from Express to Hono, setting up the AWS CodeArtifact publishing pipeline, and building the permissions layer and test suite." },
-      { "t": "AI Event Instrumentation", "d": "Made product context consumable by downstream AI agents on **10+ product surfaces** by building a reusable event-tracking React hook and instrumenting structured AI-context events with it." },
-      { "t": "Block-based AI Document UI", "d": "Delivered the platform's block-based AI document interface by implementing backend block-context extraction for LLM prompts, frontend block-form interaction, and AI resource rendering, using a block UI pattern inspired by [Adaptive Cards](https://adaptivecards.io)." },
-      { "t": "Spotlight Global Search", "d": "Co-built **Spotlight**, the platform's Cmd+K global search, which won the **Optimizely Global Hackathon 2025** and shipped to production, contributing status pills, keyboard activation, search-result separation, and segment-event telemetry." },
-      { "t": "Dark Mode", "d": "Shipped **Dark Mode** across **15+ surfaces** (modals, dropdowns, tables, library, notifications, plan share, asset upload) by refactoring theming to CSS variables and preventing bleed-through into legacy UI." },
-      { "t": "Platform Quality", "d": "Eliminated duplicate comment/task creation on rapid clicks and duplicate in-app notifications with server- and client-side guards, restored thread-reply notifications to original commenters, and added **8 missing i18n locale variants**." },
-      { "t": "Code Review & Mentorship", "d": "Reviewed **300+ pull requests** across product client/server and AI services, onboarded new team members as their buddy, and contributed to sprint planning and technical design discussions." }
+      { "t": "Comments and Attachments Redesign", "d": "Technical lead for a redesign of commenting and attachments across the product, now in staged rollout to customers: split and assigned the work and reviewed teammates' changes." },
+      { "t": "Product Rebrand", "d": "Led the product rebrand from planning to release. Split it into four phases so customers saw no change until launch, and implemented a runtime switch that loads one design-system version per session after a first approach proved unreliable. Released to all customers in June 2026." },
+      { "t": "Optiaxiom", "d": "Core member of the team that built [Optiaxiom](https://github.com/optimizely-axiom/optiaxiom), Optimizely's open-source design system. Built **14 accessible React components** with keyboard support, ARIA states and focus handling." },
+      { "t": "Design System Migration", "d": "Migrated CMP's component library onto Optiaxiom, each component behind a feature flag with the old version as a fallback, and added dark mode by moving theming to CSS variables. Released to early-access customers, then to all customers in September 2025. Wrote the migration guide." },
+      { "t": "AI Assistant", "d": "Worked on the UI resource that Optimizely's AI assistant for marketing uses to generate its UIs. Co-authored the spec for an in-app AI assistant service and SDK, built its first version, and added analytics events across the product with a reusable event-tracking React hook." },
+      { "t": "Spotlight", "d": "Co-built **Spotlight**, a Cmd+K command palette, which won the **Usability award** at the Optimizely Global Hackathon 2025 (team of 3) and then shipped to customers. Contributed status pills, keyboard activation, search-result separation, and event telemetry." },
+      { "t": "Platform Quality", "d": "Fixed duplicate React-context errors across micro-frontends with a module-federation singleton configuration, sent comment-reply notifications to all thread participants, and added **8 missing i18n locale variants**." },
+      { "t": "Code Review & Mentorship", "d": "Did about **400 code reviews** for 25 engineers, guided four junior engineers through the design-system migration, and onboarded new team members as their buddy." }
     ]
   },
   {
@@ -41,13 +40,14 @@
     "company": "Orion Informatics Ltd.",
     "location": "Dhaka, Bangladesh",
     "role": "Software Engineer",
+    "roleNote": "Software Engineering Intern, Jan – Jun 2023",
     "period": "Jan 2023 – Jan 2024",
     "current": false,
-    "summary": "Full-stack engineering on internal tooling and an automated trading integration.",
-    "themes": [".NET", "Azure", "Data Visualization"],
+    "summary": "Full-stack engineering on a trading-alert service and a fingerprint attendance system.",
+    "themes": [".NET", "Azure", "SQL Server"],
     "bullets": [
-      { "t": "Attendance Management System", "d": "Built custom graphs and advanced data filters to enhance reporting capabilities." },
-      { "t": "Automated Trading Integration", "d": "Built a two-service ASP.NET Core webhook relay that ingests TradeStation alerts, validates request integrity, and routes by trade type to a file-based queue consumed by an automated trading bot; deployed on Azure App Service." }
+      { "t": "Fingerprint Attendance System", "d": "Helped build the full dashboard software for a fingerprint attendance system: inspected the sites where the devices would be installed, wrote SQL Server stored procedures, and worked on the scheduled sync that sends device data to the main system and updates the dashboard." },
+      { "t": "Trading Alert Service", "d": "Built an ASP.NET Core web service that receives trading alerts, checks each request and queues it for an automated trading bot; deployed on Azure App Service." }
     ]
   }
 ]
