@@ -1,32 +1,34 @@
 {
   "Research Methods": [
     "Dynamic Program Analysis",
-    "Mining Software Repositories (SZZ)",
-    "Statistical Evaluation (Kendall τ, Cohen's κ, PABAK)",
-    "Inter-rater Agreement"
+    "Automated Program Repair",
+    "Empirical Studies",
+    "Mining Software Repositories"
   ],
   "Languages": [
     "TypeScript",
+    "JavaScript",
     "Python",
-    "C++"
+    "Java",
+    "C#"
   ],
   "Frontend": [
     "React",
     "Tailwind CSS",
     "shadcn/ui",
-    "Radix UI",
-    "Storybook"
+    "Storybook",
+    "Module Federation"
   ],
   "Backend": [
     "Node.js",
     "Hono",
     "Express",
-    "FastAPI"
+    "MCP"
   ],
   "Testing": [
     "Playwright",
-    "Vitest",
-    "Mocha"
+    "axe-core",
+    "Vitest"
   ],
   "Databases": [
     "MongoDB",
@@ -37,6 +39,7 @@
   "DevOps / Cloud": [
     "Docker",
     "GitHub Actions",
+    "AWS",
     "Cloudflare Workers"
   ]
 }
