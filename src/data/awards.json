@@ -32,18 +32,22 @@
     "year": "2023"
   },
   {
-    "slug": "project-showcasing-champion-2022",
-    "title": "Champion, Project Showcasing",
+    "slug": "ruet-project-showcase-champion-2022",
+    "title": "Champion, RUET project showcase",
     "org": "",
-    "year": "2022",
-    "desc": "First place at departmental project showcasing event"
+    "year": "2022"
   },
   {
-    "slug": "project-showcasing-runnerup-2021",
-    "title": "Runners-up, Project Showcasing",
+    "slug": "mist-project-showcase-runnerup-2022",
+    "title": "Runner-up, MIST project showcase",
     "org": "",
-    "year": "2021",
-    "desc": "Second place at departmental project showcasing event"
+    "year": "2022"
+  },
+  {
+    "slug": "cuet-project-showcase-runnerup-2021",
+    "title": "Runner-up, CUET project showcase",
+    "org": "",
+    "year": "2021"
   },
   {
     "slug": "leetcode-practice",
